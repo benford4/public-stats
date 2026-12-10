@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T18:25:38Z",
- "next_update_at": "2026-12-11T00:25:38Z",
+ "generated_at": "2026-12-10T19:05:22Z",
+ "next_update_at": "2026-12-11T01:05:22Z",
  "since": {
   "calls": "2026-10-28",
   "boards": "2026-12-10"
@@ -9,33 +9,40 @@
  "reuse": {
   "boards": 3,
   "embodied_kg_co2e": 180,
-  "ewaste_kg": 3.6
+  "ewaste_kg": 3.6,
+  "payback_years": 416
  },
  "periods": {
   "7d": {
-   "calls": 329,
-   "tokens_in": 282137,
-   "tokens_out": 13118,
+   "calls": 327,
+   "tokens_in": 280334,
+   "tokens_out": 13055,
    "board_hours": 0.0,
    "busy_hours": 0.0,
-   "kwh": 0.0633553,
-   "kg_co2": 0.0117885,
+   "kwh": 0.0631678,
+   "kg_co2": 0.0117427,
    "idle_avoided": {
-    "kwh": 0.00357833,
-    "kg_co2": 0.000411508
+    "kwh": 0.041325,
+    "kg_co2": 0.00520695
    },
    "datacentre": {
-    "kwh": 0.00169402,
-    "kg_co2": 0.000338803,
-    "water_l": 0.00304923
+    "kwh": 0.00168355,
+    "kg_co2": 0.000336711,
+    "water_l": 0.0030304
+   },
+   "hosted": {
+    "kwh": 0.07848,
+    "kg_co2": 0.015696,
+    "water_l": 0.08502
    },
    "heating": {
-    "kwh_heat": 0.0549892,
-    "gas_kwh_avoided": 0.0610991,
-    "kg_co2_avoided": 0.0111811,
-    "kg_co2_net_saved": 0.00086
+    "kwh_heat": 0.0548018,
+    "gas_kwh_avoided": 0.0608909,
+    "kg_co2_avoided": 0.011143,
+    "kg_co2_net_saved": 0.000867752
    },
-   "fallback_hours": 1
+   "fallback_hours": 1,
+   "net_kg_co2": 0.000599643
   },
   "30d": {
    "calls": 1129,
@@ -44,23 +51,29 @@
    "board_hours": 0.0,
    "busy_hours": 0.0,
    "kwh": 0.216915,
-   "kg_co2": 0.0367632,
+   "kg_co2": 0.0367625,
    "idle_avoided": {
-    "kwh": 0.00357833,
-    "kg_co2": 0.000411508
+    "kwh": 0.041325,
+    "kg_co2": 0.00520695
    },
    "datacentre": {
     "kwh": 0.00585399,
     "kg_co2": 0.0011708,
     "water_l": 0.0105372
    },
+   "hosted": {
+    "kwh": 0.27096,
+    "kg_co2": 0.054192,
+    "water_l": 0.29354
+   },
    "heating": {
     "kwh_heat": 0.187188,
     "gas_kwh_avoided": 0.207987,
     "kg_co2_avoided": 0.0380616,
-    "kg_co2_net_saved": 0.00561242
+    "kg_co2_net_saved": 0.00561321
    },
-   "fallback_hours": 1
+   "fallback_hours": 1,
+   "net_kg_co2": -0.00129916
   },
   "all": {
    "calls": 7646,
@@ -71,21 +84,27 @@
    "kwh": 1.04423,
    "kg_co2": 0.190522,
    "idle_avoided": {
-    "kwh": 0.00357833,
-    "kg_co2": 0.000411508
+    "kwh": 0.041325,
+    "kg_co2": 0.00520695
    },
    "datacentre": {
     "kwh": 0.0350488,
     "kg_co2": 0.00700975,
     "water_l": 0.0630878
    },
+   "hosted": {
+    "kwh": 1.83504,
+    "kg_co2": 0.367008,
+    "water_l": 1.98796
+   },
    "heating": {
     "kwh_heat": 0.998347,
     "gas_kwh_avoided": 1.10927,
     "kg_co2_avoided": 0.202997,
-    "kg_co2_net_saved": 0.0197125
+    "kg_co2_net_saved": 0.0197133
    },
-   "fallback_hours": 1
+   "fallback_hours": 1,
+   "net_kg_co2": -0.0124755
   }
  },
  "assumptions": [
@@ -178,6 +197,20 @@
    "value": 0.2,
    "unit": "kg CO2/kWh",
    "source": "Roughly a European-average grid, well below the US average, leaning against Barley. Not market-based (renewable certificates)",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Typical hosted AI request: energy",
+   "value": 0.24,
+   "unit": "Wh",
+   "source": "Google, August 2025: median Gemini Apps text prompt, including idle capacity and data-centre overheads",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Typical hosted AI request: water",
+   "value": 0.26,
+   "unit": "mL",
+   "source": "As above",
    "checked": "2026-12-10"
   },
   {
