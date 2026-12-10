@@ -1,0 +1,240 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-10T18:24:11Z",
+ "next_update_at": "2026-12-11T00:24:11Z",
+ "since": {
+  "calls": "2026-10-28",
+  "boards": "2026-12-10"
+ },
+ "reuse": {
+  "boards": 3,
+  "embodied_kg_co2e": 180,
+  "ewaste_kg": 3.6
+ },
+ "periods": {
+  "7d": {
+   "calls": 329,
+   "tokens_in": 282137,
+   "tokens_out": 13118,
+   "board_hours": 0.0,
+   "busy_hours": 0.0,
+   "kwh": 0.0633553,
+   "kg_co2": 0.0117872,
+   "idle_avoided": {
+    "kwh": 0.00220083,
+    "kg_co2": 0.000253096
+   },
+   "datacentre": {
+    "kwh": 0.00169402,
+    "kg_co2": 0.000338803,
+    "water_l": 0.00304923
+   },
+   "heating": {
+    "kwh_heat": 0.0549892,
+    "gas_kwh_avoided": 0.0610991,
+    "kg_co2_avoided": 0.0111811,
+    "kg_co2_net_saved": 0.000861305
+   },
+   "fallback_hours": 1
+  },
+  "30d": {
+   "calls": 1129,
+   "tokens_in": 971878,
+   "tokens_out": 46256,
+   "board_hours": 0.0,
+   "busy_hours": 0.0,
+   "kwh": 0.216915,
+   "kg_co2": 0.0367619,
+   "idle_avoided": {
+    "kwh": 0.00220083,
+    "kg_co2": 0.000253096
+   },
+   "datacentre": {
+    "kwh": 0.00585399,
+    "kg_co2": 0.0011708,
+    "water_l": 0.0105372
+   },
+   "heating": {
+    "kwh_heat": 0.187188,
+    "gas_kwh_avoided": 0.207987,
+    "kg_co2_avoided": 0.0380616,
+    "kg_co2_net_saved": 0.00561373
+   },
+   "fallback_hours": 1
+  },
+  "all": {
+   "calls": 7646,
+   "tokens_in": 5902216,
+   "tokens_out": 252059,
+   "board_hours": 0.0,
+   "busy_hours": 0.0,
+   "kwh": 1.04423,
+   "kg_co2": 0.190521,
+   "idle_avoided": {
+    "kwh": 0.00220083,
+    "kg_co2": 0.000253096
+   },
+   "datacentre": {
+    "kwh": 0.0350488,
+    "kg_co2": 0.00700975,
+    "water_l": 0.0630878
+   },
+   "heating": {
+    "kwh_heat": 0.998347,
+    "gas_kwh_avoided": 1.10927,
+    "kg_co2_avoided": 0.202997,
+    "kg_co2_net_saved": 0.0197138
+   },
+   "fallback_hours": 1
+  }
+ },
+ "assumptions": [
+  {
+   "name": "Grid carbon intensity",
+   "value": "GB national, measured, half-hourly",
+   "unit": "",
+   "source": "National Grid ESO Carbon Intensity API. National rather than regional: the local regional figure is mostly wind and would flatter Barley",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Grid intensity when no figure is available",
+   "value": 150,
+   "unit": "g CO2/kWh",
+   "source": "Above the recent GB average, so a gap never flatters Barley",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Extra power while answering a request (BC-250 #1)",
+   "value": 120,
+   "unit": "W",
+   "source": "Between the measured idle and flat-out draw; that board is on anyway for TV and games, so only time spent answering counts",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Cluster board power while working",
+   "value": 100,
+   "unit": "W",
+   "source": "Measured, thermal test runs 9 Dec 2026 (94 to 101 W)",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Idle power, board 6f7f",
+   "value": 37,
+   "unit": "W",
+   "source": "Measured 8 Dec 2026",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Idle power, board 9fc4",
+   "value": 20,
+   "unit": "W",
+   "source": "Measured 9 Dec 2026",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Longest gap one board sample may cover",
+   "value": 8,
+   "unit": "min",
+   "source": "Samples are taken every 4 minutes; longer gaps are not counted as on or off",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Data centre energy per input token (8B model)",
+   "value": 0.017,
+   "unit": "J",
+   "source": "Derived from the ML.ENERGY Benchmark (arXiv 2505.06371), Llama 3.1 8B on data-centre GPUs; GPU energy only, which leans against Barley",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Data centre energy per output token (8B model)",
+   "value": 0.057,
+   "unit": "J",
+   "source": "As above",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Data centre hardware energy for the same batch work",
+   "value": 0.5,
+   "unit": "x a BC-250",
+   "source": "Assumption: newer data-centre hardware does the same work on half the energy",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Data centre overhead (PUE)",
+   "value": 1.1,
+   "unit": "",
+   "source": "Typical hyperscale figure (Google's fleet reports about 1.1)",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Data centre cooling water",
+   "value": 1.8,
+   "unit": "L/kWh",
+   "source": "Commonly quoted average on-site water use for evaporatively cooled data centres",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Data centre grid carbon (location-based)",
+   "value": 0.2,
+   "unit": "kg CO2/kWh",
+   "source": "Roughly a European-average grid, well below the US average, leaning against Barley. Not market-based (renewable certificates)",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Heating counted below",
+   "value": 15.5,
+   "unit": "°C outdoors",
+   "source": "UK heating degree-day base temperature",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Heating on from",
+   "value": 6,
+   "unit": "h local",
+   "source": "Assumed timer; heating assumed off overnight",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Heating on until",
+   "value": 23,
+   "unit": "h local",
+   "source": "Assumed timer",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Gas boiler efficiency",
+   "value": 0.9,
+   "unit": "",
+   "source": "Typical modern condensing boiler",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Gas carbon",
+   "value": 0.183,
+   "unit": "kg CO2e/kWh",
+   "source": "UK government (DESNZ) conversion factors, natural gas, gross CV",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "BC-250 boards reused",
+   "value": 3,
+   "unit": "",
+   "source": "One TV/games box and two cluster boards",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "Manufacturing avoided per board",
+   "value": 60,
+   "unit": "kg CO2e",
+   "source": "Manufacturing share of a small new desktop's footprint (Dell OptiPlex Micro 7020, about 59 to 62 kg); a machine with this much graphics would be more, so this is the low end",
+   "checked": "2026-12-10"
+  },
+  {
+   "name": "E-waste per board",
+   "value": 1.2,
+   "unit": "kg",
+   "source": "Estimate, board and heatsink; not weighed",
+   "checked": "2026-12-10"
+  }
+ ]
+}
