@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T18:25:40Z",
- "next_update_at": "2026-12-21T00:25:40Z",
+ "generated_at": "2026-12-21T00:25:40Z",
+ "next_update_at": "2026-12-21T06:25:40Z",
  "since": {
   "calls": "2026-10-28",
   "boards": "2026-12-10"
@@ -14,52 +14,52 @@
  },
  "periods": {
   "7d": {
-   "calls": 704,
-   "tokens_in": 1658601,
-   "tokens_out": 532909,
+   "calls": 706,
+   "tokens_in": 1660132,
+   "tokens_out": 532976,
    "board_hours": 31.3269,
    "busy_hours": 28.4944,
-   "kwh": 4.24121,
-   "kg_co2": 0.498601,
+   "kwh": 4.24191,
+   "kg_co2": 0.498766,
    "idle_avoided": {
     "kwh": 8.62267,
-    "kg_co2": 1.06645
+    "kg_co2": 1.09094
    },
    "datacentre": {
-    "kwh": 1.58509,
-    "kg_co2": 0.317018,
-    "water_l": 2.85316
+    "kwh": 1.5851,
+    "kg_co2": 0.31702,
+    "water_l": 2.85318
    },
    "hosted": {
-    "kwh": 0.16896,
-    "kg_co2": 0.033792,
-    "water_l": 0.18304
+    "kwh": 0.16944,
+    "kg_co2": 0.033888,
+    "water_l": 0.18356
    },
    "heating": {
-    "kwh_heat": 2.78086,
-    "gas_kwh_avoided": 3.08985,
-    "kg_co2_avoided": 0.565443,
-    "kg_co2_net_saved": 0.1946
+    "kwh_heat": 2.78156,
+    "gas_kwh_avoided": 3.09062,
+    "kg_co2_avoided": 0.565584,
+    "kg_co2_net_saved": 0.194576
    },
-   "fallback_hours": 25,
-   "net_kg_co2": -0.066842
+   "fallback_hours": 31,
+   "net_kg_co2": -0.0668182
   },
   "30d": {
    "calls": 1645,
-   "tokens_in": 2476833,
-   "tokens_out": 571113,
+   "tokens_in": 2477772,
+   "tokens_out": 571094,
    "board_hours": 68.3269,
    "busy_hours": 64.695,
-   "kwh": 8.05682,
-   "kg_co2": 1.04194,
+   "kwh": 8.0577,
+   "kg_co2": 1.04208,
    "idle_avoided": {
-    "kwh": 11.713,
-    "kg_co2": 1.52262
+    "kwh": 12.055,
+    "kg_co2": 1.58726
    },
    "datacentre": {
     "kwh": 3.58104,
     "kg_co2": 0.716208,
-    "water_l": 6.44587
+    "water_l": 6.44588
    },
    "hosted": {
     "kwh": 0.3948,
@@ -67,44 +67,44 @@
     "water_l": 0.4277
    },
    "heating": {
-    "kwh_heat": 5.1705,
-    "gas_kwh_avoided": 5.745,
-    "kg_co2_avoided": 1.05133,
-    "kg_co2_net_saved": 0.283707
+    "kwh_heat": 5.17138,
+    "gas_kwh_avoided": 5.74597,
+    "kg_co2_avoided": 1.05151,
+    "kg_co2_net_saved": 0.28374
    },
-   "fallback_hours": 25,
-   "net_kg_co2": -0.00939534
+   "fallback_hours": 31,
+   "net_kg_co2": -0.00942892
   },
   "all": {
-   "calls": 8467,
-   "tokens_in": 7671550,
-   "tokens_out": 789273,
+   "calls": 8471,
+   "tokens_in": 7675147,
+   "tokens_out": 789403,
    "board_hours": 68.3269,
    "busy_hours": 64.695,
-   "kwh": 8.95607,
-   "kg_co2": 1.20743,
+   "kwh": 8.95746,
+   "kg_co2": 1.20769,
    "idle_avoided": {
-    "kwh": 11.713,
-    "kg_co2": 1.52262
+    "kwh": 12.055,
+    "kg_co2": 1.58726
    },
    "datacentre": {
-    "kwh": 3.61182,
-    "kg_co2": 0.722364,
-    "water_l": 6.50128
+    "kwh": 3.61184,
+    "kg_co2": 0.722368,
+    "water_l": 6.50132
    },
    "hosted": {
-    "kwh": 2.03208,
-    "kg_co2": 0.406416,
-    "water_l": 2.20142
+    "kwh": 2.03304,
+    "kg_co2": 0.406608,
+    "water_l": 2.20246
    },
    "heating": {
-    "kwh_heat": 6.04386,
-    "gas_kwh_avoided": 6.7154,
-    "kg_co2_avoided": 1.22892,
-    "kg_co2_net_saved": 0.300057
+    "kwh_heat": 6.04525,
+    "gas_kwh_avoided": 6.71695,
+    "kg_co2_avoided": 1.2292,
+    "kg_co2_net_saved": 0.300076
    },
-   "fallback_hours": 25,
-   "net_kg_co2": -0.0214927
+   "fallback_hours": 31,
+   "net_kg_co2": -0.0215127
   }
  },
  "assumptions": [
